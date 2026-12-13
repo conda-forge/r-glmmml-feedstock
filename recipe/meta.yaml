@@ -3,7 +3,7 @@
 
 package:
   name: r-glmmml
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b2e469154d6f94f426ff4c92367cce79697f900bc8cf5d596f684f976258861f
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
